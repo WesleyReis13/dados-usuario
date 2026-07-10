@@ -15,6 +15,9 @@ public class DadosUsuarios {
         System.out.println("Agora, digite sua idade:");
         int idade = scanner.nextInt();
 
+        System.out.println("Agora, digite seu peso:");
+        float peso = scanner.nextFloat();
+
         System.out.println("Agora, digite sua altura:");
         float altura = scanner.nextFloat();
 
@@ -25,6 +28,6 @@ public class DadosUsuarios {
 
         scanner.close();
 
-        System.out.println("O seu nome completo é " + nome + ", seu CPF é " + cpf + ", sua idade " + idade + ", sua altura " + altura + ", seu estado civil" + estadoCivil);
+        System.out.println("O seu nome completo é " + nome + ", seu CPF é " + cpf + ", sua idade " + idade + ", seu peso "+ peso + ", sua altura " + altura + ", seu estado civil " + estadoCivil);
     }
 }
